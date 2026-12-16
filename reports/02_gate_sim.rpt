@@ -1,0 +1,15 @@
+/home/kesav/Downloads/VLSI_files/simd_tapeout_final/pdk/my_dtech/Open_Source_SCL_1.2micron_PDK_digital/open_source_scl_c1d/open_pdks/sclc1d/digital_c1d/verilog/c1d.v:136: warning: Choosing typ expression.
+/home/kesav/Downloads/VLSI_files/simd_tapeout_final/pdk/my_dtech/Open_Source_SCL_1.2micron_PDK_digital/open_source_scl_c1d/open_pdks/sclc1d/digital_c1d/verilog/c1d.v:136: warning: Choosing typ expression.
+/home/kesav/Downloads/VLSI_files/simd_tapeout_final/pdk/my_dtech/Open_Source_SCL_1.2micron_PDK_digital/open_source_scl_c1d/open_pdks/sclc1d/digital_c1d/verilog/c1d.v:137: warning: Choosing typ expression.
+/home/kesav/Downloads/VLSI_files/simd_tapeout_final/pdk/my_dtech/Open_Source_SCL_1.2micron_PDK_digital/open_source_scl_c1d/open_pdks/sclc1d/digital_c1d/verilog/c1d.v:137: warning: Choosing typ expression.
+/home/kesav/Downloads/VLSI_files/simd_tapeout_final/pdk/my_dtech/Open_Source_SCL_1.2micron_PDK_digital/open_source_scl_c1d/open_pdks/sclc1d/digital_c1d/verilog/c1d.v:138: warning: Choosing typ expression.
+/home/kesav/Downloads/VLSI_files/simd_tapeout_final/pdk/my_dtech/Open_Source_SCL_1.2micron_PDK_digital/open_source_scl_c1d/open_pdks/sclc1d/digital_c1d/verilog/c1d.v:138: warning: Choosing typ expression.
+/home/kesav/Downloads/VLSI_files/simd_tapeout_final/pdk/my_dtech/Open_Source_SCL_1.2micron_PDK_digital/open_source_scl_c1d/open_pdks/sclc1d/digital_c1d/verilog/c1d.v:139: warning: Choosing typ expression.
+/home/kesav/Downloads/VLSI_files/simd_tapeout_final/pdk/my_dtech/Open_Source_SCL_1.2micron_PDK_digital/open_source_scl_c1d/open_pdks/sclc1d/digital_c1d/verilog/c1d.v:139: warning: Choosing typ expression.
+/home/kesav/Downloads/VLSI_files/simd_tapeout_final/pdk/my_dtech/Open_Source_SCL_1.2micron_PDK_digital/open_source_scl_c1d/open_pdks/sclc1d/digital_c1d/verilog/c1d.v:157: warning: Choosing typ expression.
+/home/kesav/Downloads/VLSI_files/simd_tapeout_final/pdk/my_dtech/Open_Source_SCL_1.2micron_PDK_digital/open_source_scl_c1d/open_pdks/sclc1d/digital_c1d/verilog/c1d.v:157: warning: Choosing typ expression.
+/home/kesav/Downloads/VLSI_files/simd_tapeout_final/runs/RUN/results/postlay_sim/tb_alu_post.v:19: warning: Omitting $sdf_annotate() since specify blocks are being omitted.
+VCD info: dumpfile alu_post.vcd opened for output.
+time: 470000 | out_data = 11100001 (expected 11100001)
+PASS: post-layout SDF simulation matched expected SIMD SUB result!
+/home/kesav/Downloads/VLSI_files/simd_tapeout_final/runs/RUN/results/postlay_sim/tb_alu_post.v:45: $finish called at 570000 (1ps)

@@ -1,0 +1,77 @@
+Startpoint: _656_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _648_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ _656_/C (DFFL11)
+   2.01    2.01 ^ _656_/QB (DFFL11)
+   0.43    2.44 v _566_/OUT1 (NND201)
+   1.03    3.48 v _568_/OUT1 (AND501)
+   1.00    4.48 ^ _571_/OUT1 (ADNR01)
+   0.00    4.48 ^ _648_/D (DFFL11)
+           4.48   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ _648_/C (DFFL11)
+   0.10    0.10   library hold time
+           0.10   data required time
+---------------------------------------------------------
+           0.10   data required time
+          -4.48   data arrival time
+---------------------------------------------------------
+           4.38   slack (MET)
+
+
+Startpoint: _649_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _647_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ _649_/C (DFFL11)
+   2.07    2.07 ^ _649_/Q (DFFL11)
+   1.28    3.34 ^ fanout209/OUT1 (DELBUF)
+   1.72    5.06 ^ fanout207/OUT1 (DELBUF)
+   0.92    5.98 v _351_/OUT1 (NOR200)
+   0.74    6.73 ^ _395_/OUT1 (ORND01)
+   1.37    8.10 ^ wire63/OUT1 (DELBUF)
+   1.43    9.53 ^ fanout61/OUT1 (DELBUF)
+   0.60   10.13 v _421_/OUT1 (ORND01)
+   1.50   11.62 v wire51/OUT1 (DELBUF)
+   0.73   12.36 ^ _443_/OUT1 (ADNR01)
+   1.38   13.73 ^ fanout20/OUT1 (DELBUF)
+   0.63   14.36 v _471_/OUT1 (ORND01)
+   1.64   16.00 v fanout12/OUT1 (DELBUF)
+   0.75   16.75 ^ _516_/OUT1 (ADNR01)
+   1.51   18.26 ^ fanout9/OUT1 (DELBUF)
+   0.80   19.06 v _518_/OUT1 (NOR200)
+   0.87   19.93 ^ _523_/OUT1 (ORND01)
+   0.70   20.64 v _524_/OUT1 (ADNR01)
+   1.87   22.51 ^ _532_/OUT1 (NOR301)
+   0.84   23.35 v _534_/OUT1 (NOR300)
+   1.78   25.13 v wire1/OUT1 (DELBUF)
+   0.00   25.13 v _647_/D (DFFL11)
+          25.13   data arrival time
+
+  25.00   25.00   clock clk (rise edge)
+   0.00   25.00   clock network delay (ideal)
+   0.00   25.00   clock reconvergence pessimism
+          25.00 ^ _647_/C (DFFL11)
+  -0.45   24.55   library setup time
+          24.55   data required time
+---------------------------------------------------------
+          24.55   data required time
+         -25.13   data arrival time
+---------------------------------------------------------
+          -0.59   slack (VIOLATED)
+
+

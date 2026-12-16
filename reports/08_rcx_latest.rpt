@@ -1,0 +1,25 @@
+[INFO ODB-0225]     Created 1 library cells
+[INFO ODB-0226] Finished LEF file:  /home/kesav/Downloads/VLSI_files/simd_tapeout_final/pdk/my_dtech/Open_Source_SCL_1.2micron_PDK_digital/open_source_scl_c1d/open_pdks/sclc1d/digital_c1d/lef/corner_c1d.lef
+[INFO ODB-0127] Reading DEF file: /home/kesav/Downloads/VLSI_files/simd_tapeout_final/runs/RUN/results/routing/simd_rt.def
+[INFO ODB-0128] Design: alu
+[INFO ODB-0130]     Created 22 pins.
+[INFO ODB-0131]     Created 23506 components and 48636 component-terminals.
+[INFO ODB-0132]     Created 2 special nets and 47012 connections.
+[INFO ODB-0133]     Created 604 nets and 1624 connections.
+[INFO ODB-0134] Finished DEF file: /home/kesav/Downloads/VLSI_files/simd_tapeout_final/runs/RUN/results/routing/simd_rt.def
+[INFO RCX-0431] Defined process_corner /home/kesav/Downloads/VLSI_files/simd_tapeout_final/pdk/my_dtech/Open_Source_SCL_1.2micron_PDK_digital/open_source_scl_c1d/open_pdks/sclc1d/libs.tech/openrcx/scl_c1d.rcx.lib with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner /home/kesav/Downloads/VLSI_files/simd_tapeout_final/pdk/my_dtech/Open_Source_SCL_1.2micron_PDK_digital/open_source_scl_c1d/open_pdks/sclc1d/libs.tech/openrcx/scl_c1d.rcx.lib
+[INFO RCX-0008] extracting parasitics of alu ...
+[INFO RCX-0435] Reading extraction model file /home/kesav/Downloads/VLSI_files/simd_tapeout_final/pdk/my_dtech/Open_Source_SCL_1.2micron_PDK_digital/open_source_scl_c1d/open_pdks/sclc1d/libs.tech/openrcx/scl_c1d.rcx.lib ...
+[INFO RCX-0436] RC segment generation alu (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 1484 rc segments
+[INFO RCX-0439] Coupling Cap extraction alu ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0043] 6346 wires to be extracted
+[INFO RCX-0442] 49% completion -- 3164 wires have been extracted
+[INFO RCX-0442] 100% completion -- 6346 wires have been extracted
+[INFO RCX-0045] Extract 604 nets, 2080 rsegs, 2080 caps, 4912 ccs
+[INFO RCX-0015] Finished extracting alu.
+[INFO RCX-0016] Writing SPEF ...
+[INFO RCX-0443] 604 nets finished
+[INFO RCX-0017] Finished writing SPEF ...

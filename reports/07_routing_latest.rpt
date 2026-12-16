@@ -1,0 +1,30 @@
+Total wire length = 252714 um.
+Total wire length on LAYER metal1 = 90546 um.
+Total wire length on LAYER metal2 = 162168 um.
+Total number of vias = 3547.
+Up-via summary (total 3547):.
+
+---------------
+   poly       0
+ metal1    3547
+---------------
+           3547
+
+
+[INFO DRT-0198] Complete detail routing.
+Total wire length = 252714 um.
+Total wire length on LAYER metal1 = 90546 um.
+Total wire length on LAYER metal2 = 162168 um.
+Total number of vias = 3547.
+Up-via summary (total 3547):.
+
+---------------
+   poly       0
+ metal1    3547
+---------------
+           3547
+
+
+[INFO DRT-0267] cpu time = 02:20:24, elapsed time = 02:20:34, memory = 299.56 (MB), peak = 314.77 (MB)
+
+[INFO DRT-0180] Post processing.

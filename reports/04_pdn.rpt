@@ -1,0 +1,25 @@
+OpenROAD 41a51eaf4ca2171c92ff38afb91eb37bbd3f36da 
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0222] Reading LEF file: /home/kesav/Downloads/VLSI_files/simd_tapeout/my_dtech/Open_Source_SCL_1.2micron_PDK_digital/open_source_scl_c1d/open_pdks/sclc1d/digital_c1d/lef/tech_c1d.lef
+[INFO ODB-0223]     Created 6 technology layers
+[INFO ODB-0224]     Created 1 technology vias
+[INFO ODB-0226] Finished LEF file:  /home/kesav/Downloads/VLSI_files/simd_tapeout/my_dtech/Open_Source_SCL_1.2micron_PDK_digital/open_source_scl_c1d/open_pdks/sclc1d/digital_c1d/lef/tech_c1d.lef
+[INFO ODB-0222] Reading LEF file: /home/kesav/Downloads/VLSI_files/simd_tapeout/my_dtech/Open_Source_SCL_1.2micron_PDK_digital/open_source_scl_c1d/open_pdks/sclc1d/digital_c1d/lef/core_c1d.lef
+[INFO ODB-0225]     Created 68 library cells
+[INFO ODB-0226] Finished LEF file:  /home/kesav/Downloads/VLSI_files/simd_tapeout/my_dtech/Open_Source_SCL_1.2micron_PDK_digital/open_source_scl_c1d/open_pdks/sclc1d/digital_c1d/lef/core_c1d.lef
+[INFO ODB-0222] Reading LEF file: /home/kesav/Downloads/VLSI_files/simd_tapeout/my_dtech/Open_Source_SCL_1.2micron_PDK_digital/open_source_scl_c1d/open_pdks/sclc1d/digital_c1d/lef/io_c1d.lef
+[WARNING ODB-0176] error: undefined layer (via) referenced
+[WARNING ODB-0176] error: undefined layer (via) referenced
+[INFO ODB-0225]     Created 20 library cells
+[INFO ODB-0226] Finished LEF file:  /home/kesav/Downloads/VLSI_files/simd_tapeout/my_dtech/Open_Source_SCL_1.2micron_PDK_digital/open_source_scl_c1d/open_pdks/sclc1d/digital_c1d/lef/io_c1d.lef
+[INFO ODB-0222] Reading LEF file: /home/kesav/Downloads/VLSI_files/simd_tapeout/my_dtech/Open_Source_SCL_1.2micron_PDK_digital/open_source_scl_c1d/open_pdks/sclc1d/digital_c1d/lef/corner_c1d.lef
+[INFO ODB-0225]     Created 1 library cells
+[INFO ODB-0226] Finished LEF file:  /home/kesav/Downloads/VLSI_files/simd_tapeout/my_dtech/Open_Source_SCL_1.2micron_PDK_digital/open_source_scl_c1d/open_pdks/sclc1d/digital_c1d/lef/corner_c1d.lef
+[INFO ODB-0127] Reading DEF file: /home/kesav/Downloads/VLSI_files/simd_tapeout/runs/RUN/results/floorplan/simd_fp.def
+[INFO ODB-0128] Design: alu
+[INFO ODB-0130]     Created 20 pins.
+[INFO ODB-0131]     Created 315 components and 1696 component-terminals.
+[INFO ODB-0133]     Created 356 nets and 1066 connections.
+[INFO ODB-0134] Finished DEF file: /home/kesav/Downloads/VLSI_files/simd_tapeout/runs/RUN/results/floorplan/simd_fp.def
+[INFO PDN-0001] Inserting grid: Core_1

@@ -1,0 +1,6 @@
+VCD info: dumpfile runs/RUN/results/prelay_sim/simd_out.vcd opened for output.
+time: 51000 | load_sel = 01 | input_a = 01010111
+time: 151000 | load_sel = 10 | input_b = 01110110
+time: 251000 | load_sel = 11 | opcode = 010 | bit_sel = 10
+time: 351000 | add = 11100001 | out_data = 11100001
+/home/kesav/Downloads/VLSI_files/simd_tapeout_final/sim/tb_alu.v:45: $finish called at 851000 (1ps)

@@ -1,0 +1,35 @@
+original HPWL          105099.6 u
+legalized HPWL         132911.8 u
+delta HPWL                   26 %
+
+[INFO RSZ-0058] Using max wire length 33511um.
+[INFO RSZ-0034] Found 57 slew violations.
+[INFO RSZ-0035] Found 89 fanout violations.
+[INFO RSZ-0036] Found 2 capacitance violations.
+[INFO RSZ-0038] Inserted 202 buffers in 141 nets.
+[INFO RSZ-0039] Resized 15 instances.
+wns -3.92
+tns -5.34
+max slew
+
+Pin                                    Limit    Slew   Slack
+------------------------------------------------------------
+_360_/D0                                2.50    2.90   -0.40 (VIOLATED)
+
+max capacitance
+
+Pin                                    Limit     Cap   Slack
+------------------------------------------------------------
+fanout110/OUT1                          0.81    0.76    0.05 (MET)
+
+[WARNING DPL-0038] No 1-site fill cells detected.  To remove 1-site gaps use the -disallow_one_site_gaps flag.
+Placement Analysis
+---------------------------------
+total displacement      25571.5 u
+average displacement       47.6 u
+max displacement          176.0 u
+original HPWL          175338.0 u
+legalized HPWL         199287.4 u
+delta HPWL                   14 %
+
+Success: Manual placement reached.

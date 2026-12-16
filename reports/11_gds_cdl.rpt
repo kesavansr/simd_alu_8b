@@ -1,0 +1,7 @@
+The positive power supply is : VDD  The negative one : VSS  Busses are delimited by <:>
+... end of SPICE netlist parsing : 93 cells found in the SPICE netist.
+
+simd_rt_pwr.v : VERILOG netlist successfully translated to the SPICE netlist : alu.cdl
+
+Warning: No mapping for purpose 'OUTLINE' - layer is ignored (line=6, cell=, file=simd_rt.def)
+alu.gds written, top cell: alu
