@@ -1,0 +1,12 @@
+# Exclude proprietary/foundry PDK & binary files
+pdk/
+PadFrame_C1D/
+*.gds
+*.spef
+*.sdf
+*.lvsdb
+*_extracted.cir
+*.vvp
+*.vcd
+*.log
+__pycache__/

@@ -1,0 +1,36 @@
+21. Printing statistics.
+
+=== alu ===
+
+   Number of wires:                344
+   Number of wire bits:            376
+   Number of public wires:           9
+   Number of public wire bits:      41
+   Number of ports:                  5
+   Number of port bits:             20
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                335
+     ADNR01                         23
+     ADOR16                          2
+     AND201                          9
+     AND301                          2
+     AND401                          1
+     AND501                          2
+     DFFL11                         29
+     INVR01                          4
+     MX201B                          2
+     MX2101                          4
+     NND201                         47
+     NND300                         11
+     NOR200                         96
+     NOR300                         46
+     NOR601                          1
+     OR2101                         12
+     OR3101                          5
+     OR4101                          3
+     ORND01                         19
+     XNR201                         13
+     XOR201                          4
+

@@ -1,0 +1,5 @@
+create_clock -name clk -period 25 [get_ports clk]
+set_input_delay 5 -clock clk [get_ports {rst load_sel input_data}]
+set_output_delay 5 -clock clk [get_ports out_data]
+set_input_transition 2.5 [all_inputs]
+set_load 0.05 [all_outputs]

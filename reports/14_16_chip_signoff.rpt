@@ -1,0 +1,13 @@
+Top-level signal M2 polygons (expect 21: 19 single-M2 + 2 for input_data[2] M1 bridge): 21
+Wrote /home/kesav/Downloads/VLSI_files/simd_tapeout_final/padframe/OS0274_alu_03122026_v0.gds
+Writing report database: /home/kesav/Downloads/VLSI_files/simd_tapeout_final/padframe/OS0274_alu_03122026_v0_drc.txt ..
+Total elapsed: 68.200s  Memory: 566.00M
+2026-12-03 17:21:37 +0530: Starting running SCL C1D Klayout LVS runset on /home/kesav/Downloads/VLSI_files/simd_tapeout_final/padframe/OS0274_alu_03122026_v0.gds with top cell OS0274
+2026-12-03 17:21:38 +0530: flat  mode is enabled.
+2026-12-03 17:21:38 +0530: Netlist file: /home/kesav/Downloads/VLSI_files/simd_tapeout_final/padframe/OS0274_alu_03122026_v0.cdl
+2026-12-03 17:21:38 +0530: Extracted netlist file: OS0274_extracted.cir
+2026-12-03 17:21:38 +0530: Final report: OS0274.lvsdb
+2026-12-03 17:22:08 +0530: LVS Total Run time 30.593205 seconds
+2026-12-03 17:22:08 +0530: ==========================================
+2026-12-03 17:22:08 +0530: INFO : Congratulations! Netlists match.
+2026-12-03 17:22:08 +0530: ==========================================

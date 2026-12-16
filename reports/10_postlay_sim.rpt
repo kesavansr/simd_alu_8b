@@ -1,0 +1,4 @@
+VCD info: dumpfile alu_post.vcd opened for output.
+time: 470000 | out_data = 11100001 (expected 11100001)
+PASS: post-layout SDF simulation matched expected SIMD SUB result!
+tb_alu_post.v:45: $finish called at 570000 (1ps)
